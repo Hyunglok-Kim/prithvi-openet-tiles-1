@@ -14,7 +14,7 @@ rounded. Use the GeoTIFFs for any calculation; they will be released after the p
 `background/` holds a different product, MOD16A2GF (MODIS/Terra Net Evapotranspiration, gap-filled (MOD16A2GF v061), NASA LP DAAC), as a coarse backdrop for the rest of the
 globe. It is not Prithvi-OpenET-Tower output.
 
-Made by `pipeline/make_preview_copy.py` of the portal repository from data version `prototype-2026-11-15`.
+Made by `pipeline/make_preview_copy.py` of the portal repository from data version `prototype-2026-12-01`.
 Do not edit by hand: rebuild and replace.
 
 HydroAI Lab, Gwangju Institute of Science and Technology — hyunglokkim@gist.ac.kr
